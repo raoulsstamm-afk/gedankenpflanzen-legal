@@ -77,6 +77,17 @@
     margin-top: 3px; letter-spacing: 0.3px;
   }
   .link-content { flex: 1; text-align: left; }
+  .link.haupt {
+    background: #1A1208; color: #fff;
+    padding: 18px 18px; font-size: 19px;
+    box-shadow: 0 8px 22px rgba(26,18,8,0.25);
+  }
+  .link.haupt .sub { color: rgba(255,255,255,0.75); }
+  .start-hier {
+    font-family: 'GrislyBeast', serif;
+    font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
+    color: #4A7035; margin-bottom: -4px;
+  }
   footer {
     margin-top: 48px; font-size: 12px;
     font-family: 'GrislyBeast', serif;
@@ -94,23 +105,14 @@
 
     <div class="links">
 
-      <a class="link" id="app-link" href="https://apps.apple.com/de/app/id6761543902">
+      <div class="start-hier">Start hier</div>
+      <a class="link haupt" id="app-link" href="https://apps.apple.com/de/app/id6761543902">
         <span class="icon-box app">
           <img src="app-icon.png" alt="">
         </span>
         <span class="link-content">
           Gedankenpflanzen-App laden
-          <div class="sub">7 Tage kostenlos testen</div>
-        </span>
-      </a>
-
-      <a class="link" href="https://raoulsstamm-afk.github.io/kopfkiste-legal/get.html">
-        <span class="icon-box app">
-          <img src="kopfkiste-icon.png" alt="">
-        </span>
-        <span class="link-content">
-          Kopfkiste-App laden
-          <div class="sub">Alles aus dem Kopf. Für Köpfe, die nie Pause machen</div>
+          <div class="sub">3 Minuten am Tag · 7 Tage gratis</div>
         </span>
       </a>
 
@@ -124,6 +126,16 @@
         <span class="link-content">
           Scheiß-Drauf-Tagebuch
           <div class="sub">Die 90-Tage-Herausforderung</div>
+        </span>
+      </a>
+
+      <a class="link" href="https://raoulsstamm-afk.github.io/kopfkiste-legal/get.html">
+        <span class="icon-box app">
+          <img src="kopfkiste-icon.png" alt="">
+        </span>
+        <span class="link-content">
+          Kopfkiste-App laden
+          <div class="sub">Alles aus dem Kopf. Für Köpfe, die nie Pause machen</div>
         </span>
       </a>
 
